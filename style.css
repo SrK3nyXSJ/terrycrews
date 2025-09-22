@@ -1,0 +1,125 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: rgb(174, 212, 255);
+    margin: 2%;
+}
+header{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1%;
+    margin-top: 1%;
+}
+header .topo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    border: solid 1px rgb(136, 196, 255);
+    border-radius: 20px;
+    background-color: rgb(135, 196, 255);
+    margin-bottom: 1%;
+    margin-top: 1%;
+}
+header .topo img{
+    height: 80%;
+    width: 90%;
+    border-radius: 20px;
+    border: solid 2px black;
+    margin-bottom: 1%;
+    margin-top: 1%;
+}
+header .topo h1{
+ font-size: 7vh;
+}
+main{
+    width: 80%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1%;
+    margin-top: 1%;
+}
+main .parte1{
+    border: solid 1px rgb(124, 188, 252);
+    border-radius: 20px;
+    background-color: rgb(124, 188, 252);
+    width: 80%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1%;
+    margin-top: 1%;
+    margin-right: 1%;
+}
+main .imagem{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50%;
+    width: 50%;
+}
+main .imagem img{
+    height: 50%;
+    border: solid 2px black;
+    border-radius: 20px;
+}
+
+main .texto{
+    display: flex;
+    height: 50%;
+    width: 50%;
+    flex-direction: column;
+}
+main .parte2{
+    border: solid 1px rgb(104, 174, 243);
+    border-radius: 20px;
+    background-color: rgb(104, 174, 243);
+    width: 80%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-left: 1%;
+}
+main .marcos{
+    display: flex;
+    height: 50%;
+    width: 45%;
+    flex-direction: column;
+}
+main .curiosidades{
+    display: flex;
+    height: 50%;
+    width: 45%;
+    flex-direction: column;
+}
+.frases{
+    width: 80%;
+    height: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: solid 1px rgb(87, 159, 231);
+    border-radius: 20px;
+    background-color: rgb(87, 159, 231);
+}
+.frases .imagem2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50%;
+    width: 50%;
+
+}
+.frases .imagem2 img{
+    height: 50%;
+    border: solid 2px black;
+    border-radius: 20px;
+}
